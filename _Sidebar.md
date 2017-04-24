@@ -1,6 +1,6 @@
 # Contents
 1. [Wiki Home](#wiki-home)
-2. [Contained Nearest Centroid](#contained-nearest-centroid-intro)
+2. [Contained Nearest Centroid](contained-nearest-centroid-intro)
 3. [Sum Cost Distances](#sum-cost-distances-intro)
 
 <a name="wiki-home">https://github.com/NSW-OEH-EMS-KST/kst-custom-tools/wiki</a>
