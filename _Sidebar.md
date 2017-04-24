@@ -2,4 +2,4 @@
 1. [Wiki Home](https://github.com/NSW-OEH-EMS-KST/kst-custom-tools/wiki)
 2. [Contained Nearest Centroid](https://github.com/NSW-OEH-EMS-KST/kst-custom-tools/wiki/Contained-Nearest-Centroid-Tool)
 3. [Sum Cost Distances](https://github.com/NSW-OEH-EMS-KST/kst-custom-tools/wiki/Sum-Cost-Distances-Tool)
-  1. [Input Parameters](https://github.com/NSW-OEH-EMS-KST/kst-custom-tools/wiki/Sum-Cost-Distances-Input-Parameters)
+   1. [Input Parameters](https://github.com/NSW-OEH-EMS-KST/kst-custom-tools/wiki/Sum-Cost-Distances-Input-Parameters)
