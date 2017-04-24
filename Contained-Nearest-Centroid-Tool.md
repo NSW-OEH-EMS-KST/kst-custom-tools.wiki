@@ -1,1 +1,1 @@
-c
+This tool finds the point contained within a polygon that is nearest to the polygon's centroid.
