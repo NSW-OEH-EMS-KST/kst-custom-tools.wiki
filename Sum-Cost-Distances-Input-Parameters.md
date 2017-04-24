@@ -1,0 +1,1 @@
+![sum cost distances input parameters](https://github.com/NSW-OEH-EMS-KST/kst-custom-tools/blob/master/images/sum-cost-distances-input.PNG)
